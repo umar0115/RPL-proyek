@@ -1,0 +1,11 @@
+# hasil kompilasi
+out/
+# JAR connector (unduh sendiri, lihat README)
+lib/*.jar
+# konfigurasi lokal berisi password database
+config.properties
+# file sistem / editor
+.DS_Store
+.idea/
+.vscode/
+*.iml

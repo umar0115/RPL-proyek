@@ -1,0 +1,411 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R ] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 14008 >>
+stream
+0.50 w 0.60 0.60 0.60 RG 50.00 52.00 m 545.00 52.00 l S
+0 g BT /F1 8.00 Tf 50.00 40.00 Td (Hasil pengelompokan bersifat rekomendasi; keputusan akhir pengadaan stok berada di tangan pemilik toko.) Tj ET
+0 g BT /F1 8.00 Tf 495.00 28.00 Td (Halaman 1) Tj ET
+0 g BT /F2 15.00 Tf 50.00 790.00 Td (LAPORAN HASIL PENGELOMPOKAN PRODUK) Tj ET
+0 g BT /F1 10.00 Tf 50.00 773.00 Td (Toko Sembako Berkah Jaya - Metode K-Means Clustering) Tj ET
+1.00 w 0.20 0.20 0.20 RG 50.00 763.00 m 545.00 763.00 l S
+0 g BT /F1 10.00 Tf 50.00 745.00 Td (Periode data) Tj ET
+0 g BT /F1 10.00 Tf 200.00 745.00 Td (: 01-11-2026 s.d. 30-11-2026) Tj ET
+0 g BT /F1 10.00 Tf 50.00 731.00 Td (Jumlah klaster \(k\)) Tj ET
+0 g BT /F1 10.00 Tf 200.00 731.00 Td (: 3) Tj ET
+0 g BT /F1 10.00 Tf 50.00 717.00 Td (Jumlah produk dianalisis) Tj ET
+0 g BT /F1 10.00 Tf 200.00 717.00 Td (: 31) Tj ET
+0 g BT /F1 10.00 Tf 50.00 703.00 Td (Iterasi sampai konvergen) Tj ET
+0 g BT /F1 10.00 Tf 200.00 703.00 Td (: 2) Tj ET
+0 g BT /F1 10.00 Tf 50.00 689.00 Td (Diproses pada) Tj ET
+0 g BT /F1 10.00 Tf 200.00 689.00 Td (: 12-12-2026 19:45) Tj ET
+0 g BT /F2 11.00 Tf 50.00 667.00 Td (Ringkasan Klaster) Tj ET
+0.85 0.89 0.95 rg 50.00 643.00 495.00 15.00 re f
+0 g BT /F2 9.00 Tf 53.00 647.00 Td (Klaster) Tj ET
+0 g BT /F2 9.00 Tf 128.00 647.00 Td (Jml Produk) Tj ET
+0 g BT /F2 9.00 Tf 188.00 647.00 Td (Rata2 Terjual) Tj ET
+0 g BT /F2 9.00 Tf 268.00 647.00 Td (Rata2 Sisa Stok) Tj ET
+0 g BT /F2 9.00 Tf 353.00 647.00 Td (Rekomendasi) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 643.00 m 545.00 643.00 l S
+0.12 0.47 0.71 rg BT /F2 9.00 Tf 53.00 631.00 Td (Laris) Tj ET
+0 g BT /F1 9.00 Tf 128.00 631.00 Td (9) Tj ET
+0 g BT /F1 9.00 Tf 188.00 631.00 Td (274.6) Tj ET
+0 g BT /F1 9.00 Tf 268.00 631.00 Td (30.8) Tj ET
+0 g BT /F1 9.00 Tf 353.00 631.00 Td (Prioritaskan pengadaan ulang \(restock\)) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 627.00 m 545.00 627.00 l S
+1.00 0.50 0.05 rg BT /F2 9.00 Tf 53.00 615.00 Td (Sedang) Tj ET
+0 g BT /F1 9.00 Tf 128.00 615.00 Td (12) Tj ET
+0 g BT /F1 9.00 Tf 188.00 615.00 Td (95.8) Tj ET
+0 g BT /F1 9.00 Tf 268.00 615.00 Td (84.9) Tj ET
+0 g BT /F1 9.00 Tf 353.00 615.00 Td (Pertahankan jumlah stok saat ini) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 611.00 m 545.00 611.00 l S
+0.17 0.63 0.17 rg BT /F2 9.00 Tf 53.00 599.00 Td (Kurang Laku) Tj ET
+0 g BT /F1 9.00 Tf 128.00 599.00 Td (10) Tj ET
+0 g BT /F1 9.00 Tf 188.00 599.00 Td (15.1) Tj ET
+0 g BT /F1 9.00 Tf 268.00 599.00 Td (133.7) Tj ET
+0 g BT /F1 9.00 Tf 353.00 599.00 Td (Kurangi atau tunda pengadaan) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 595.00 m 545.00 595.00 l S
+0 g BT /F2 11.00 Tf 50.00 569.00 Td (Daftar Produk per Klaster) Tj ET
+0.85 0.89 0.95 rg 50.00 545.00 495.00 15.00 re f
+0 g BT /F2 9.00 Tf 53.00 549.00 Td (No) Tj ET
+0 g BT /F2 9.00 Tf 81.00 549.00 Td (Kode) Tj ET
+0 g BT /F2 9.00 Tf 141.00 549.00 Td (Nama Produk) Tj ET
+0 g BT /F2 9.00 Tf 353.00 549.00 Td (Terjual) Tj ET
+0 g BT /F2 9.00 Tf 408.00 549.00 Td (Sisa Stok) Tj ET
+0 g BT /F2 9.00 Tf 468.00 549.00 Td (Klaster) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 545.00 m 545.00 545.00 l S
+0 g BT /F1 9.00 Tf 53.00 533.00 Td (1) Tj ET
+0 g BT /F1 9.00 Tf 81.00 533.00 Td (MIE-006) Tj ET
+0 g BT /F1 9.00 Tf 141.00 533.00 Td (Mie Instan Kuah Soto) Tj ET
+0 g BT /F1 9.00 Tf 353.00 533.00 Td (337) Tj ET
+0 g BT /F1 9.00 Tf 408.00 533.00 Td (28) Tj ET
+0.12 0.47 0.71 rg BT /F2 9.00 Tf 468.00 533.00 Td (Laris) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 529.00 m 545.00 529.00 l S
+0 g BT /F1 9.00 Tf 53.00 517.00 Td (2) Tj ET
+0 g BT /F1 9.00 Tf 81.00 517.00 Td (TLR-004) Tj ET
+0 g BT /F1 9.00 Tf 141.00 517.00 Td (Telur Ayam 1 Kg) Tj ET
+0 g BT /F1 9.00 Tf 353.00 517.00 Td (336) Tj ET
+0 g BT /F1 9.00 Tf 408.00 517.00 Td (38) Tj ET
+0.12 0.47 0.71 rg BT /F2 9.00 Tf 468.00 517.00 Td (Laris) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 513.00 m 545.00 513.00 l S
+0 g BT /F1 9.00 Tf 53.00 501.00 Td (3) Tj ET
+0 g BT /F1 9.00 Tf 81.00 501.00 Td (RKK-009) Tj ET
+0 g BT /F1 9.00 Tf 141.00 501.00 Td (Kerupuk Aci 250 g) Tj ET
+0 g BT /F1 9.00 Tf 353.00 501.00 Td (322) Tj ET
+0 g BT /F1 9.00 Tf 408.00 501.00 Td (28) Tj ET
+0.12 0.47 0.71 rg BT /F2 9.00 Tf 468.00 501.00 Td (Laris) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 497.00 m 545.00 497.00 l S
+0 g BT /F1 9.00 Tf 53.00 485.00 Td (4) Tj ET
+0 g BT /F1 9.00 Tf 81.00 485.00 Td (AMG-008) Tj ET
+0 g BT /F1 9.00 Tf 141.00 485.00 Td (Air Mineral Galon) Tj ET
+0 g BT /F1 9.00 Tf 353.00 485.00 Td (302) Tj ET
+0 g BT /F1 9.00 Tf 408.00 485.00 Td (43) Tj ET
+0.12 0.47 0.71 rg BT /F2 9.00 Tf 468.00 485.00 Td (Laris) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 481.00 m 545.00 481.00 l S
+0 g BT /F1 9.00 Tf 53.00 469.00 Td (5) Tj ET
+0 g BT /F1 9.00 Tf 81.00 469.00 Td (BRS-001) Tj ET
+0 g BT /F1 9.00 Tf 141.00 469.00 Td (Beras Premium 5 Kg) Tj ET
+0 g BT /F1 9.00 Tf 353.00 469.00 Td (293) Tj ET
+0 g BT /F1 9.00 Tf 408.00 469.00 Td (27) Tj ET
+0.12 0.47 0.71 rg BT /F2 9.00 Tf 468.00 469.00 Td (Laris) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 465.00 m 545.00 465.00 l S
+0 g BT /F1 9.00 Tf 53.00 453.00 Td (6) Tj ET
+0 g BT /F1 9.00 Tf 81.00 453.00 Td (GLA-003) Tj ET
+0 g BT /F1 9.00 Tf 141.00 453.00 Td (Gula Pasir 1 Kg) Tj ET
+0 g BT /F1 9.00 Tf 353.00 453.00 Td (232) Tj ET
+0 g BT /F1 9.00 Tf 408.00 453.00 Td (44) Tj ET
+0.12 0.47 0.71 rg BT /F2 9.00 Tf 468.00 453.00 Td (Laris) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 449.00 m 545.00 449.00 l S
+0 g BT /F1 9.00 Tf 53.00 437.00 Td (7) Tj ET
+0 g BT /F1 9.00 Tf 81.00 437.00 Td (KOP-007) Tj ET
+0 g BT /F1 9.00 Tf 141.00 437.00 Td (Kopi Sachet Hitam) Tj ET
+0 g BT /F1 9.00 Tf 353.00 437.00 Td (224) Tj ET
+0 g BT /F1 9.00 Tf 408.00 437.00 Td (19) Tj ET
+0.12 0.47 0.71 rg BT /F2 9.00 Tf 468.00 437.00 Td (Laris) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 433.00 m 545.00 433.00 l S
+0 g BT /F1 9.00 Tf 53.00 421.00 Td (8) Tj ET
+0 g BT /F1 9.00 Tf 81.00 421.00 Td (MIE-005) Tj ET
+0 g BT /F1 9.00 Tf 141.00 421.00 Td (Mie Instan Goreng) Tj ET
+0 g BT /F1 9.00 Tf 353.00 421.00 Td (219) Tj ET
+0 g BT /F1 9.00 Tf 408.00 421.00 Td (31) Tj ET
+0.12 0.47 0.71 rg BT /F2 9.00 Tf 468.00 421.00 Td (Laris) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 417.00 m 545.00 417.00 l S
+0 g BT /F1 9.00 Tf 53.00 405.00 Td (9) Tj ET
+0 g BT /F1 9.00 Tf 81.00 405.00 Td (MYK-002) Tj ET
+0 g BT /F1 9.00 Tf 141.00 405.00 Td (Minyak Goreng 2 L) Tj ET
+0 g BT /F1 9.00 Tf 353.00 405.00 Td (206) Tj ET
+0 g BT /F1 9.00 Tf 408.00 405.00 Td (19) Tj ET
+0.12 0.47 0.71 rg BT /F2 9.00 Tf 468.00 405.00 Td (Laris) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 401.00 m 545.00 401.00 l S
+0 g BT /F1 9.00 Tf 53.00 389.00 Td (10) Tj ET
+0 g BT /F1 9.00 Tf 81.00 389.00 Td (GRM-016) Tj ET
+0 g BT /F1 9.00 Tf 141.00 389.00 Td (Garam Dapur Halus) Tj ET
+0 g BT /F1 9.00 Tf 353.00 389.00 Td (124) Tj ET
+0 g BT /F1 9.00 Tf 408.00 389.00 Td (52) Tj ET
+1.00 0.50 0.05 rg BT /F2 9.00 Tf 468.00 389.00 Td (Sedang) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 385.00 m 545.00 385.00 l S
+0 g BT /F1 9.00 Tf 53.00 373.00 Td (11) Tj ET
+0 g BT /F1 9.00 Tf 81.00 373.00 Td (TEH-011) Tj ET
+0 g BT /F1 9.00 Tf 141.00 373.00 Td (Teh Celup Isi 25) Tj ET
+0 g BT /F1 9.00 Tf 353.00 373.00 Td (122) Tj ET
+0 g BT /F1 9.00 Tf 408.00 373.00 Td (76) Tj ET
+1.00 0.50 0.05 rg BT /F2 9.00 Tf 468.00 373.00 Td (Sedang) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 369.00 m 545.00 369.00 l S
+0 g BT /F1 9.00 Tf 53.00 357.00 Td (12) Tj ET
+0 g BT /F1 9.00 Tf 81.00 357.00 Td (CBE-021) Tj ET
+0 g BT /F1 9.00 Tf 141.00 357.00 Td (Cabai Rawit 250 g) Tj ET
+0 g BT /F1 9.00 Tf 353.00 357.00 Td (120) Tj ET
+0 g BT /F1 9.00 Tf 408.00 357.00 Td (63) Tj ET
+1.00 0.50 0.05 rg BT /F2 9.00 Tf 468.00 357.00 Td (Sedang) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 353.00 m 545.00 353.00 l S
+0 g BT /F1 9.00 Tf 53.00 341.00 Td (13) Tj ET
+0 g BT /F1 9.00 Tf 81.00 341.00 Td (SKM-013) Tj ET
+0 g BT /F1 9.00 Tf 141.00 341.00 Td (Susu Kental Manis) Tj ET
+0 g BT /F1 9.00 Tf 353.00 341.00 Td (120) Tj ET
+0 g BT /F1 9.00 Tf 408.00 341.00 Td (104) Tj ET
+1.00 0.50 0.05 rg BT /F2 9.00 Tf 468.00 341.00 Td (Sedang) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 337.00 m 545.00 337.00 l S
+0 g BT /F1 9.00 Tf 53.00 325.00 Td (14) Tj ET
+0 g BT /F1 9.00 Tf 81.00 325.00 Td (TPG-010) Tj ET
+0 g BT /F1 9.00 Tf 141.00 325.00 Td (Tepung Terigu 1 Kg) Tj ET
+0 g BT /F1 9.00 Tf 353.00 325.00 Td (111) Tj ET
+0 g BT /F1 9.00 Tf 408.00 325.00 Td (64) Tj ET
+1.00 0.50 0.05 rg BT /F2 9.00 Tf 468.00 325.00 Td (Sedang) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 321.00 m 545.00 321.00 l S
+0 g BT /F1 9.00 Tf 53.00 309.00 Td (15) Tj ET
+0 g BT /F1 9.00 Tf 81.00 309.00 Td (MRG-018) Tj ET
+0 g BT /F1 9.00 Tf 141.00 309.00 Td (Margarin 200 g) Tj ET
+0 g BT /F1 9.00 Tf 353.00 309.00 Td (98) Tj ET
+0 g BT /F1 9.00 Tf 408.00 309.00 Td (110) Tj ET
+1.00 0.50 0.05 rg BT /F2 9.00 Tf 468.00 309.00 Td (Sedang) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 305.00 m 545.00 305.00 l S
+0 g BT /F1 9.00 Tf 53.00 293.00 Td (16) Tj ET
+0 g BT /F1 9.00 Tf 81.00 293.00 Td (SNT-017) Tj ET
+0 g BT /F1 9.00 Tf 141.00 293.00 Td (Santan Instan 65 ml) Tj ET
+0 g BT /F1 9.00 Tf 353.00 293.00 Td (91) Tj ET
+0 g BT /F1 9.00 Tf 408.00 293.00 Td (80) Tj ET
+1.00 0.50 0.05 rg BT /F2 9.00 Tf 468.00 293.00 Td (Sedang) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 289.00 m 545.00 289.00 l S
+0 g BT /F1 9.00 Tf 53.00 277.00 Td (17) Tj ET
+0 g BT /F1 9.00 Tf 81.00 277.00 Td (BWM-020) Tj ET
+0 g BT /F1 9.00 Tf 141.00 277.00 Td (Bawang Merah 1 Kg) Tj ET
+0 g BT /F1 9.00 Tf 353.00 277.00 Td (88) Tj ET
+0 g BT /F1 9.00 Tf 408.00 277.00 Td (86) Tj ET
+1.00 0.50 0.05 rg BT /F2 9.00 Tf 468.00 277.00 Td (Sedang) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 273.00 m 545.00 273.00 l S
+0 g BT /F1 9.00 Tf 53.00 261.00 Td (18) Tj ET
+0 g BT /F1 9.00 Tf 81.00 261.00 Td (DTG-015) Tj ET
+0 g BT /F1 9.00 Tf 141.00 261.00 Td (Deterjen Bubuk 800 g) Tj ET
+0 g BT /F1 9.00 Tf 353.00 261.00 Td (85) Tj ET
+0 g BT /F1 9.00 Tf 408.00 261.00 Td (103) Tj ET
+1.00 0.50 0.05 rg BT /F2 9.00 Tf 468.00 261.00 Td (Sedang) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 257.00 m 545.00 257.00 l S
+0 g BT /F1 9.00 Tf 53.00 245.00 Td (19) Tj ET
+0 g BT /F1 9.00 Tf 81.00 245.00 Td (KCP-012) Tj ET
+0 g BT /F1 9.00 Tf 141.00 245.00 Td (Kecap Manis 275 ml) Tj ET
+0 g BT /F1 9.00 Tf 353.00 245.00 Td (68) Tj ET
+0 g BT /F1 9.00 Tf 408.00 245.00 Td (103) Tj ET
+1.00 0.50 0.05 rg BT /F2 9.00 Tf 468.00 245.00 Td (Sedang) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 241.00 m 545.00 241.00 l S
+0 g BT /F1 9.00 Tf 53.00 229.00 Td (20) Tj ET
+0 g BT /F1 9.00 Tf 81.00 229.00 Td (SBN-014) Tj ET
+0 g BT /F1 9.00 Tf 141.00 229.00 Td (Sabun Mandi Batang) Tj ET
+0 g BT /F1 9.00 Tf 353.00 229.00 Td (62) Tj ET
+0 g BT /F1 9.00 Tf 408.00 229.00 Td (86) Tj ET
+1.00 0.50 0.05 rg BT /F2 9.00 Tf 468.00 229.00 Td (Sedang) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 225.00 m 545.00 225.00 l S
+0 g BT /F1 9.00 Tf 53.00 213.00 Td (21) Tj ET
+0 g BT /F1 9.00 Tf 81.00 213.00 Td (SUS-019) Tj ET
+0 g BT /F1 9.00 Tf 141.00 213.00 Td (Susu UHT Cokelat) Tj ET
+0 g BT /F1 9.00 Tf 353.00 213.00 Td (61) Tj ET
+0 g BT /F1 9.00 Tf 408.00 213.00 Td (92) Tj ET
+1.00 0.50 0.05 rg BT /F2 9.00 Tf 468.00 213.00 Td (Sedang) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 209.00 m 545.00 209.00 l S
+0 g BT /F1 9.00 Tf 53.00 197.00 Td (22) Tj ET
+0 g BT /F1 9.00 Tf 81.00 197.00 Td (PSN-031) Tj ET
+0 g BT /F1 9.00 Tf 141.00 197.00 Td (Pasta Gigi 120 g) Tj ET
+0 g BT /F1 9.00 Tf 353.00 197.00 Td (25) Tj ET
+0 g BT /F1 9.00 Tf 408.00 197.00 Td (123) Tj ET
+0.17 0.63 0.17 rg BT /F2 9.00 Tf 468.00 197.00 Td (Kurang Laku) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 193.00 m 545.00 193.00 l S
+0 g BT /F1 9.00 Tf 53.00 181.00 Td (23) Tj ET
+0 g BT /F1 9.00 Tf 81.00 181.00 Td (VNL-029) Tj ET
+0 g BT /F1 9.00 Tf 141.00 181.00 Td (Vanili Bubuk) Tj ET
+0 g BT /F1 9.00 Tf 353.00 181.00 Td (24) Tj ET
+0 g BT /F1 9.00 Tf 408.00 181.00 Td (110) Tj ET
+0.17 0.63 0.17 rg BT /F2 9.00 Tf 468.00 181.00 Td (Kurang Laku) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 177.00 m 545.00 177.00 l S
+0 g BT /F1 9.00 Tf 53.00 165.00 Td (24) Tj ET
+0 g BT /F1 9.00 Tf 81.00 165.00 Td (BSK-026) Tj ET
+0 g BT /F1 9.00 Tf 141.00 165.00 Td (Biskuit Kaleng Assorted) Tj ET
+0 g BT /F1 9.00 Tf 353.00 165.00 Td (23) Tj ET
+0 g BT /F1 9.00 Tf 408.00 165.00 Td (159) Tj ET
+0.17 0.63 0.17 rg BT /F2 9.00 Tf 468.00 165.00 Td (Kurang Laku) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 161.00 m 545.00 161.00 l S
+0 g BT /F1 9.00 Tf 53.00 149.00 Td (25) Tj ET
+0 g BT /F1 9.00 Tf 81.00 149.00 Td (KCH-030) Tj ET
+0 g BT /F1 9.00 Tf 141.00 149.00 Td (Kacang Hijau 500 g) Tj ET
+0 g BT /F1 9.00 Tf 353.00 149.00 Td (18) Tj ET
+0 g BT /F1 9.00 Tf 408.00 149.00 Td (116) Tj ET
+0.17 0.63 0.17 rg BT /F2 9.00 Tf 468.00 149.00 Td (Kurang Laku) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 145.00 m 545.00 145.00 l S
+0 g BT /F1 9.00 Tf 53.00 133.00 Td (26) Tj ET
+0 g BT /F1 9.00 Tf 81.00 133.00 Td (KRN-023) Tj ET
+0 g BT /F1 9.00 Tf 141.00 133.00 Td (Kornet Sapi Kaleng) Tj ET
+0 g BT /F1 9.00 Tf 353.00 133.00 Td (18) Tj ET
+0 g BT /F1 9.00 Tf 408.00 133.00 Td (162) Tj ET
+0.17 0.63 0.17 rg BT /F2 9.00 Tf 468.00 133.00 Td (Kurang Laku) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 129.00 m 545.00 129.00 l S
+0 g BT /F1 9.00 Tf 53.00 117.00 Td (27) Tj ET
+0 g BT /F1 9.00 Tf 81.00 117.00 Td (MDU-024) Tj ET
+0 g BT /F1 9.00 Tf 141.00 117.00 Td (Madu Murni 250 ml) Tj ET
+0 g BT /F1 9.00 Tf 353.00 117.00 Td (15) Tj ET
+0 g BT /F1 9.00 Tf 408.00 117.00 Td (177) Tj ET
+0.17 0.63 0.17 rg BT /F2 9.00 Tf 468.00 117.00 Td (Kurang Laku) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 113.00 m 545.00 113.00 l S
+0 g BT /F1 9.00 Tf 53.00 101.00 Td (28) Tj ET
+0 g BT /F1 9.00 Tf 81.00 101.00 Td (AGR-028) Tj ET
+0 g BT /F1 9.00 Tf 141.00 101.00 Td (Agar-agar Bubuk) Tj ET
+0 g BT /F1 9.00 Tf 353.00 101.00 Td (14) Tj ET
+0 g BT /F1 9.00 Tf 408.00 101.00 Td (109) Tj ET
+0.17 0.63 0.17 rg BT /F2 9.00 Tf 468.00 101.00 Td (Kurang Laku) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 97.00 m 545.00 97.00 l S
+0 g BT /F1 9.00 Tf 53.00 85.00 Td (29) Tj ET
+0 g BT /F1 9.00 Tf 81.00 85.00 Td (SRD-022) Tj ET
+0 g BT /F1 9.00 Tf 141.00 85.00 Td (Sarden Kaleng) Tj ET
+0 g BT /F1 9.00 Tf 353.00 85.00 Td (6) Tj ET
+0 g BT /F1 9.00 Tf 408.00 85.00 Td (112) Tj ET
+0.17 0.63 0.17 rg BT /F2 9.00 Tf 468.00 85.00 Td (Kurang Laku) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 81.00 m 545.00 81.00 l S
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 1436 >>
+stream
+0.50 w 0.60 0.60 0.60 RG 50.00 52.00 m 545.00 52.00 l S
+0 g BT /F1 8.00 Tf 50.00 40.00 Td (Hasil pengelompokan bersifat rekomendasi; keputusan akhir pengadaan stok berada di tangan pemilik toko.) Tj ET
+0 g BT /F1 8.00 Tf 495.00 28.00 Td (Halaman 2) Tj ET
+0.85 0.89 0.95 rg 50.00 796.00 495.00 15.00 re f
+0 g BT /F2 9.00 Tf 53.00 800.00 Td (No) Tj ET
+0 g BT /F2 9.00 Tf 81.00 800.00 Td (Kode) Tj ET
+0 g BT /F2 9.00 Tf 141.00 800.00 Td (Nama Produk) Tj ET
+0 g BT /F2 9.00 Tf 353.00 800.00 Td (Terjual) Tj ET
+0 g BT /F2 9.00 Tf 408.00 800.00 Td (Sisa Stok) Tj ET
+0 g BT /F2 9.00 Tf 468.00 800.00 Td (Klaster) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 796.00 m 545.00 796.00 l S
+0 g BT /F1 9.00 Tf 53.00 784.00 Td (30) Tj ET
+0 g BT /F1 9.00 Tf 81.00 784.00 Td (SLI-027) Tj ET
+0 g BT /F1 9.00 Tf 141.00 784.00 Td (Selai Kacang 340 g) Tj ET
+0 g BT /F1 9.00 Tf 353.00 784.00 Td (4) Tj ET
+0 g BT /F1 9.00 Tf 408.00 784.00 Td (116) Tj ET
+0.17 0.63 0.17 rg BT /F2 9.00 Tf 468.00 784.00 Td (Kurang Laku) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 780.00 m 545.00 780.00 l S
+0 g BT /F1 9.00 Tf 53.00 768.00 Td (31) Tj ET
+0 g BT /F1 9.00 Tf 81.00 768.00 Td (SRP-025) Tj ET
+0 g BT /F1 9.00 Tf 141.00 768.00 Td (Sirup Markisa 460 ml) Tj ET
+0 g BT /F1 9.00 Tf 353.00 768.00 Td (4) Tj ET
+0 g BT /F1 9.00 Tf 408.00 768.00 Td (153) Tj ET
+0.17 0.63 0.17 rg BT /F2 9.00 Tf 468.00 768.00 Td (Kurang Laku) Tj ET
+0.30 w 0.70 0.70 0.70 RG 50.00 764.00 m 545.00 764.00 l S
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 4070 >>
+stream
+0.50 w 0.60 0.60 0.60 RG 50.00 52.00 m 545.00 52.00 l S
+0 g BT /F1 8.00 Tf 50.00 40.00 Td (Hasil pengelompokan bersifat rekomendasi; keputusan akhir pengadaan stok berada di tangan pemilik toko.) Tj ET
+0 g BT /F1 8.00 Tf 495.00 28.00 Td (Halaman 3) Tj ET
+0 g BT /F2 13.00 Tf 50.00 790.00 Td (Grafik Scatter Plot Hasil Klaster) Tj ET
+0.30 w 0.85 0.85 0.85 RG 95.00 380.00 m 95.00 720.00 l S
+0.30 w 0.85 0.85 0.85 RG 95.00 380.00 m 535.00 380.00 l S
+0 g BT /F1 8.00 Tf 87.00 367.00 Td (0) Tj ET
+0 g BT /F1 8.00 Tf 65.00 377.00 Td (0) Tj ET
+0.30 w 0.85 0.85 0.85 RG 183.00 380.00 m 183.00 720.00 l S
+0.30 w 0.85 0.85 0.85 RG 95.00 448.00 m 535.00 448.00 l S
+0 g BT /F1 8.00 Tf 175.00 367.00 Td (100) Tj ET
+0 g BT /F1 8.00 Tf 65.00 445.00 Td (40) Tj ET
+0.30 w 0.85 0.85 0.85 RG 271.00 380.00 m 271.00 720.00 l S
+0.30 w 0.85 0.85 0.85 RG 95.00 516.00 m 535.00 516.00 l S
+0 g BT /F1 8.00 Tf 263.00 367.00 Td (200) Tj ET
+0 g BT /F1 8.00 Tf 65.00 513.00 Td (80) Tj ET
+0.30 w 0.85 0.85 0.85 RG 359.00 380.00 m 359.00 720.00 l S
+0.30 w 0.85 0.85 0.85 RG 95.00 584.00 m 535.00 584.00 l S
+0 g BT /F1 8.00 Tf 351.00 367.00 Td (300) Tj ET
+0 g BT /F1 8.00 Tf 65.00 581.00 Td (120) Tj ET
+0.30 w 0.85 0.85 0.85 RG 447.00 380.00 m 447.00 720.00 l S
+0.30 w 0.85 0.85 0.85 RG 95.00 652.00 m 535.00 652.00 l S
+0 g BT /F1 8.00 Tf 439.00 367.00 Td (400) Tj ET
+0 g BT /F1 8.00 Tf 65.00 649.00 Td (160) Tj ET
+0.30 w 0.85 0.85 0.85 RG 535.00 380.00 m 535.00 720.00 l S
+0.30 w 0.85 0.85 0.85 RG 95.00 720.00 m 535.00 720.00 l S
+0 g BT /F1 8.00 Tf 527.00 367.00 Td (500) Tj ET
+0 g BT /F1 8.00 Tf 65.00 717.00 Td (200) Tj ET
+0.80 w 0 0 0 RG 95.00 380.00 440.00 340.00 re S
+0 g BT /F2 9.00 Tf 270.00 350.00 Td (Jumlah Terjual \(unit\)) Tj ET
+0 g BT /F2 9.00 Tf 45.00 728.00 Td (Sisa Stok \(unit\)) Tj ET
+0.12 0.47 0.71 rg 388.56 424.60 6.00 6.00 re f
+0.12 0.47 0.71 rg 387.68 441.60 6.00 6.00 re f
+0.12 0.47 0.71 rg 375.36 424.60 6.00 6.00 re f
+0.12 0.47 0.71 rg 357.76 450.10 6.00 6.00 re f
+0.12 0.47 0.71 rg 349.84 422.90 6.00 6.00 re f
+0.12 0.47 0.71 rg 296.16 451.80 6.00 6.00 re f
+0.12 0.47 0.71 rg 289.12 409.30 6.00 6.00 re f
+0.12 0.47 0.71 rg 284.72 429.70 6.00 6.00 re f
+0.12 0.47 0.71 rg 273.28 409.30 6.00 6.00 re f
+1.00 0.50 0.05 rg 201.12 465.40 6.00 6.00 re f
+1.00 0.50 0.05 rg 199.36 506.20 6.00 6.00 re f
+1.00 0.50 0.05 rg 197.60 484.10 6.00 6.00 re f
+1.00 0.50 0.05 rg 197.60 553.80 6.00 6.00 re f
+1.00 0.50 0.05 rg 189.68 485.80 6.00 6.00 re f
+1.00 0.50 0.05 rg 178.24 564.00 6.00 6.00 re f
+1.00 0.50 0.05 rg 172.08 513.00 6.00 6.00 re f
+1.00 0.50 0.05 rg 169.44 523.20 6.00 6.00 re f
+1.00 0.50 0.05 rg 166.80 552.10 6.00 6.00 re f
+1.00 0.50 0.05 rg 151.84 552.10 6.00 6.00 re f
+1.00 0.50 0.05 rg 146.56 523.20 6.00 6.00 re f
+1.00 0.50 0.05 rg 145.68 533.40 6.00 6.00 re f
+0.17 0.63 0.17 rg 114.00 586.10 6.00 6.00 re f
+0.17 0.63 0.17 rg 113.12 564.00 6.00 6.00 re f
+0.17 0.63 0.17 rg 112.24 647.30 6.00 6.00 re f
+0.17 0.63 0.17 rg 107.84 574.20 6.00 6.00 re f
+0.17 0.63 0.17 rg 107.84 652.40 6.00 6.00 re f
+0.17 0.63 0.17 rg 105.20 677.90 6.00 6.00 re f
+0.17 0.63 0.17 rg 104.32 562.30 6.00 6.00 re f
+0.17 0.63 0.17 rg 97.28 567.40 6.00 6.00 re f
+0.17 0.63 0.17 rg 95.52 574.20 6.00 6.00 re f
+0.17 0.63 0.17 rg 95.52 637.10 6.00 6.00 re f
+2.00 w 0.00 0.00 0.00 RG 330.61 426.32 m 342.61 438.32 l S
+2.00 w 0.00 0.00 0.00 RG 330.61 438.32 m 342.61 426.32 l S
+2.00 w 0.00 0.00 0.00 RG 173.33 518.36 m 185.33 530.36 l S
+2.00 w 0.00 0.00 0.00 RG 173.33 530.36 m 185.33 518.36 l S
+2.00 w 0.00 0.00 0.00 RG 102.29 601.29 m 114.29 613.29 l S
+2.00 w 0.00 0.00 0.00 RG 102.29 613.29 m 114.29 601.29 l S
+0.12 0.47 0.71 rg 95.00 325.00 8.00 8.00 re f
+0 g BT /F1 9.00 Tf 107.00 325.00 Td (Laris \(9\)) Tj ET
+1.00 0.50 0.05 rg 160.00 325.00 8.00 8.00 re f
+0 g BT /F1 9.00 Tf 172.00 325.00 Td (Sedang \(12\)) Tj ET
+0.17 0.63 0.17 rg 235.00 325.00 8.00 8.00 re f
+0 g BT /F1 9.00 Tf 247.00 325.00 Td (Kurang Laku \(10\)) Tj ET
+1.50 w 0.00 0.00 0.00 RG 335.00 324.00 m 343.00 334.00 l S
+1.50 w 0.00 0.00 0.00 RG 335.00 334.00 m 343.00 324.00 l S
+0 g BT /F1 9.00 Tf 347.00 325.00 Td (Centroid) Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000128 00000 n 
+0000000225 00000 n 
+0000000327 00000 n 
+0000000463 00000 n 
+0000014523 00000 n 
+0000014659 00000 n 
+0000016146 00000 n 
+0000016283 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+20405
+%%EOF

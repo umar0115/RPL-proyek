@@ -1,0 +1,33 @@
+[LULUS] UT-01 Preprocessing membuang nilai kosong, negatif, dan duplikat (7 -> 2 data)
+[LULUS] UT-02 Filter produk aktif hanya meloloskan produk dengan penjualan > 0
+[LULUS] UT-03 Normalisasi min-max menghasilkan nilai 0-1 (min = 0, maks = 1)
+[LULUS] UT-04 Klasterisasi ditolak bila belum preprocessing (NFR-04)
+[LULUS] UT-05 Klasterisasi ditolak bila sudah preprocessing tetapi belum normalisasi
+[LULUS] UT-06 K-Means k=3 membentuk 3 klaster dan mencakup seluruh 31 produk (jumlah anggota = 31)
+[LULUS] UT-07 Klaster diberi nama Laris, Sedang, Kurang Laku berurutan menurut penjualan
+[LULUS] UT-08 Algoritma konvergen sebelum batas iterasi maksimum (2 iterasi)
+[LULUS] UT-09 Setiap produk berada pada klaster dengan centroid terdekat (jarak Euclidean)
+[LULUS] UT-10 Hasil konsisten pada dua kali proses dengan data yang sama (NFR-08)
+[LULUS] UT-11 Nilai k dapat diubah (k=4 menghasilkan 4 klaster: Laris, Sedang 1, Sedang 2, Kurang Laku)
+[LULUS] UT-12 SSE berkurang ketika k bertambah (k=4 <= k=3)
+[LULUS] UT-13 k < 2 ditolak
+[LULUS] UT-14 k lebih besar dari jumlah produk ditolak
+[LULUS] UT-15 Nilai bawaan k dibaca dari konfigurasi = 3
+[LULUS] UT-16 1000 produk selesai < 10 detik (NFR-01): 13.9 ms, 9 iterasi
+[LULUS] UT-17 Password disimpan sebagai hash PBKDF2, bukan teks asli (NFR-05)
+[LULUS] UT-18 Verifikasi password benar lulus, password salah ditolak
+[LULUS] UT-19 Dua hash dari password sama berbeda (salt acak)
+[LULUS] UT-20 Login dengan username dan password benar berhasil (FR-11)
+[LULUS] UT-21 Login dengan password salah ditolak (FR-12)
+[LULUS] UT-22 Login dengan username tidak dikenal ditolak (FR-12)
+[LULUS] UT-23 Login dengan isian kosong ditolak
+[LULUS] UT-24 Alur controller menjalankan 5 tahap dan mencatat log
+[LULUS] UT-25 Hasil klaster disimpan dan dapat dimuat ulang tanpa memproses ulang (NFR-03)
+[LULUS] UT-26 Periode terbalik ditolak
+[LULUS] UT-27 Periode tanpa transaksi menghasilkan DataKosongException (NFR-10)
+[LULUS] UT-28 Analisis tanpa login ditolak (NFR-06)
+[LULUS] UT-29 Ekspor PDF menghasilkan berkas valid (header %PDF-, penutup %%EOF, 20692 byte)
+[LULUS] UT-30 Pratinjau laporan memuat ringkasan klaster dan seluruh 31 produk
+
+Waktu K-Means 31 produk: 2.09 ms; SSE k=3: 0.6933; SSE k=4: 0.5587
+Ringkasan: 30 lulus, 0 gagal dari 30 kasus uji.
